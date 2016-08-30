@@ -22,6 +22,14 @@ Skills required: C++, Python
 
 現在の大腸菌モデルでは、1分子粒度で表現されている"Entity"と、濃度のように分子種ごとに数で定義される"Pool"のふたつの表現様式が混在している。そこでこのEntityとPoolにまたがる反応を実現できるようにする。
 
+# Unity
+
+Member: Suguru Kato
+
+Unityで遊ぶ。
+UnityでE-Cell4の結果を可視化する。
+反応とかの情報を表示するところまでやるか（できるか）は未定。
+
 # E-Cell3
 
 # SPADE
