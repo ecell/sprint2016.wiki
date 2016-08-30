@@ -31,6 +31,10 @@ Skills required: C++, Python
 # WBA
 
 # Spatiocyte on a GPU
+Member: Satya Arjunan
+
+Skills required: C++
+
 Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Diffusion is the most costly operation
 * Parallelize diffusion with GPUs
