@@ -11,6 +11,7 @@ E-Cell4で1分子粒度のシミュレーションを行うGARUDA gadgetを作�
 
 - E-Cellは1つのモデルに対して複数のアルゴリズム，空間表現のシミュレータを容易にスイッチできることが最大の特徴だがあえてそれを捨てる
 - GARUDAのために1分子粒度のシミュレーション機能のみを切り出しgadgetを作る
+- Jupyterも使わない，とりあえずExcelのスプレッドシートがあればGARUDAからE-Cellを試すことができるようにする
 - InputもoutputもExcel
 
 # ursuppe
