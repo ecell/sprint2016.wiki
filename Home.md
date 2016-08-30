@@ -49,3 +49,10 @@ Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Use C++ STL-like library of CUDA API called [Thrust](http://docs.nvidia.com/cuda/thrust/index.html)
 * Experimental code is available at https://github.com/satya-arjunan/spatiocyte-cuda 
 
+# E-Cell4 DataSource  
+
+Member: Keita Sasaki
+
+データベースからデータを抽出し、シミュレーションで使いやすい形に整形する。　　
+時間があれば、E-Cell4のReactionを生成できるようにする。
+　　
