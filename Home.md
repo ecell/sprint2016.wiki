@@ -5,7 +5,7 @@ Please write a brief explanation with a link to your project page.
 
 # E-Cell4 GARUDA
 
-# E-Cell4 egfrd
+# E-Cell4 GFRD
 
 # E-Cell3
 
