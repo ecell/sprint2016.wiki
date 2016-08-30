@@ -3,7 +3,15 @@ Welcome to the sprint2016 wiki!
 各プロジェクトの短い説明文とあなたのプロジェクトのページへのリンクを書いてください．
 Please write a brief explanation with a link to your project page.
 
-# E-Cell4
+# E-Cell4, Garuda
+
+Member: Kozo Nishida
+
+E-Cell4で1分子粒度のシミュレーションを行うGARUDA gadgetを作る．
+
+- E-Cellは1つのモデルに対して複数のアルゴリズム，空間表現のシミュレータを容易に切り替えることが最大の特徴だがあえてそれを捨てる
+- GARUDAのために1分子粒度のシミュレーション機能のみを切り出しgadgetを作る
+- InputもoutputもExcel
 
 # ursuppe
 
