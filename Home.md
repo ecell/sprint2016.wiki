@@ -17,7 +17,7 @@ E-Cell4で1分子粒度のシミュレーションを行うGARUDA gadgetを作�
 
 Member: Kazunari Kaizu
 
-Skill: C++, Python
+Skills required: C++, Python
 
 現在の大腸菌モデルでは、1分子粒度で表現されている"Entity"と、濃度のように分子種ごとに数で定義される"Pool"のふたつの表現様式が混在している。そこでこのEntityとPoolにまたがる反応を実現できるようにする。
 
