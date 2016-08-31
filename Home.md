@@ -55,4 +55,9 @@ Member: Keita Sasaki
 
 データベースからデータを抽出し、シミュレーションで使いやすい形に整形する。　　
 時間があれば、E-Cell4のReactionを生成できるようにする。
-　　
+
+# egfrd + structure
+
+Member: Toru Niina
+
+ecell/egfrdに粒子を反射する壁としてのポリゴンを導入する。
