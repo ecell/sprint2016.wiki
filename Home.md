@@ -22,6 +22,11 @@ Skills required: C++, Python
 
 現在の大腸菌モデルでは、1分子粒度で表現されている"Entity"と、濃度のように分子種ごとに数で定義される"Pool"のふたつの表現様式が混在している。そこでこのEntityとPoolにまたがる反応を実現できるようにする。
 
+Results:
+
+EntityとPoolにまたがる反応はprotein_modification_reactionsとしてPoolだけの反応と区別した。EnzymaticProteinModificationReactionEventとして確率論的かつ離散的に発火するイベントを新たに作成し、各反応について解かせた。Poolの酵素量は濃度から分子数に変換され、発火した際に1分子分の濃度を変化させる。これに対応するため、Pool内の通常の常微分方程式を扱うEnzymaticChemicalReactionEventも、ステップ開始時にPoolの状態を保存しておき、離散ステップ内にPoolの値が変更されていた場合はその差分をステップ後に適用することとした。
+正しく動作することを確認するため、thioredoxin 1によるSO3生成反応を例とした。その結果、このイベントを用いると、これまで生成が確認されなかったSO3が増加したため今回の実装は機能していると思われ。
+
 # Unity
 
 Member: Suguru Kato
