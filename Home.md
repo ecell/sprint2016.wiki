@@ -26,6 +26,8 @@ Skills required: C++, Python
 
 Member: Suguru Kato
 
+Repository: https://github.com/0ncorhynchus/unity_ecell
+
 Unityで遊ぶ。
 UnityでE-Cell4の結果を可視化する。
 反応とかの情報を表示するところまでやるか（できるか）は未定。
