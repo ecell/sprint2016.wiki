@@ -63,6 +63,11 @@ Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Use C++ STL-like library of CUDA API called [Thrust](http://docs.nvidia.com/cuda/thrust/index.html)
 * Experimental code is available at https://github.com/satya-arjunan/spatiocyte-cuda 
 
+# Spindle motion affects EB1 comet trajectory tracking
+Member: Chew Wei Xiang
+
+EB1 comet data from Lattice Light Sheet imaging contains rich spatiotemporal information about microtubule dynamics in dividing cell. However, accurate tracking of the comets are hindered by several factors that include the motion of spindle. In previous analysis, the translation and rotation of spindle with respect to the cell have been corrected. Still, the tracking results contains zig-zag trajectory and contains widely distributed comet speed. In this work, i look into the other modes of spindle motion: spindle length fluctuation and the rotational movement of centrosomes along the spindle axis. The effect of the motions on apparent EB1 comet speed and comet trajectory are simulated. Simulated result will be subjected to movement correction in the future.    
+
 # E-Cell4 DataSource  
 
 Member: Keita Sasaki
