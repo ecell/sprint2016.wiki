@@ -33,6 +33,11 @@ UnityでE-Cell4の結果を可視化する。
 反応とかの情報を表示するところまでやるか（できるか）は未定。
 
 # E-Cell3
+Member: Asami Narita(B2), Yuki Sasahara(B2), Ayaka Matsuo(B3), Shoko Jinno(B4), Maiko Wakita(B4)
+
+E-Cell3を用いたシミュレーションプロジェクト。遺伝子回路(B2:Narita), 赤血球(B3:Matsuo), 肝臓(B4:Jinno),
+神経(B4:Wakita)のシミュレーション並びにPythonスクリプトによるE-Cellシミュレーションの実行(B2:Sasahara)に関して
+モデル化やスクリプトの作成を行う。
 
 # SPADE
 
