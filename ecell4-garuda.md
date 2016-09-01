@@ -7,14 +7,13 @@
 ## extremely simple GARUDA gadget
 - https://github.com/kozo2/keggclient-gadget
 
-## about Excel gadget
-- http://50.112.254.186/node/70
-- Windowsのみのサポート
-
 ## about Algo builder gadget
 - https://github.com/kozo2/keggclient-gadget は大部分のガジェットで共通するソケット通信部分なども自分で書いておりガジェット作成者の重荷となっていた
 - SBI Nikos Tsorman さんによる Algo builder では上記のようなソケット通信部分を書くことを不要にしPythonやRなどの
 
+## about Excel gadget
+- http://50.112.254.186/node/70
+- Windowsのみのサポート
 
 ## E-Cell4 single particle simulation gadget
 
