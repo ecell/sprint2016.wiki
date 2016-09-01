@@ -25,6 +25,7 @@ Skills required: C++, Python
 Results:
 
 Ecocycから取得するEntityとPoolにまたがる反応はprotein_modification_reactions.csvとしてPoolだけの反応(reactions.csv)と区別した。シミュレーションでは、EnzymaticProteinModificationReactionEventとして確率論的かつ離散的に発火するイベントを新たに作成し、各反応について解かせた。Poolの酵素量は濃度から分子数に変換され、発火した際に1分子分の濃度を変化させる。これに対応するため、Pool内の通常の常微分方程式を扱うEnzymaticChemicalReactionEventも、ステップ開始時にPoolの状態を保存しておき、離散ステップ内にPoolの値が変更されていた場合はその差分をステップ後に適用することとした。
+
 正しく動作することを確認するため、thioredoxin 1によるSO3生成反応を例とした。その結果、このイベントを用いると、これまで生成が確認されなかったSO3が増加したため今回の実装は機能していると思われ。
 
 # Unity
