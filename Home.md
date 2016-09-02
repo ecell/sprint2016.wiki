@@ -54,6 +54,14 @@ VariableをMolarConcで設定できないため、これをできるように、
 
 # SPADE
 
+SPADEプロジェクトでは、CRIPSRやTALENなどとは異なる新たなゲノム編集に使えるタンパク質を既知のさまざまなゲノムデータ、メタゲノムデータから発見するための解析アルゴリズム・解析パイプラインを実装することを目的としている。
+
+Members: Soh Ishiguro, Dan Yamamoto, Hideto Mori
+
+
+- NCBIにあるPlasmidのアノテーションおよび塩基配列データを統合した
+- Inverted repeats sequencesを任意のgenbank fileから計算し、必要な統計量を計算する解析pipelineを実装した
+
 # Imaging
 
 Member : Masaki Watabe
