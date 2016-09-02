@@ -25,17 +25,13 @@
     0.1 | 2 | 2 | 58 | ...
     ... | ... | ... | ...
 
+    
 
-- 売りであるJupyter統合もここでは捨てる，インストールもgadgetの中で行う(E-Cellアイコンのクリックだけで内部で行う)，とりあえずExcelのスプレッドシートがあればGARUDAからE-Cellを試すことができるようにする
-- InputもoutputもExcel
+## 結果
+- EGFRDSimulator は 上記の単純な可逆反応1本，0.01秒刻み0.1秒までのシミュレーションでもWindows10ラップトップ corei7 5500U では計算が終わらなかった
+- 現状のGARUDAの提供形態ではWindowsローカルのE-Cell4しかシミュレーション
 
-## Abstract
-- バイオソフトコネクティングプラットフォームにE-Cell4のGARUDAガジェットを追加する
-- E-Cell4はJupyterやRule-based modelingを統合したモデリングプラットフォームであるがガジェットでは「お試し」用途を想定し，機能を非常に限定したものにする．
-- マルチアルゴリズム機能を提供せず 1分子粒度のシミュレーション技術のみ提供する
-
-## extremely simple GARUDA gadget
-- https://github.com/kozo2/keggclient-gadget
+![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
 
 ## about Algo builder gadget
 - https://github.com/kozo2/keggclient-gadget は大部分のガジェットで共通するソケット通信部分なども自分で書いておりガジェット作成者の重荷となっていた
