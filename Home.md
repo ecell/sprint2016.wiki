@@ -135,6 +135,10 @@ ecell/BDsimulationに粒子を反射する壁としてのポリゴンを導入�
 
 https://github.com/ToruNiina/ecell4/tree/sprint
 
+結果:
+
+[!BDpolygon](bdstr_60.gif)
+
 # WeBBs
 
 Member: Yasuhide Onuma
