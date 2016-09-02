@@ -74,7 +74,7 @@ Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Diffusion is the most costly operation
 * Parallelize diffusion with GPUs
 * Use C++ STL-like library of CUDA API called [Thrust](http://docs.nvidia.com/cuda/thrust/index.html)
-* Experimental code is available at https://github.com/satya-arjunan/spatiocyte-cuda 
+* Code is available at https://github.com/satya-arjunan/spatiocyte-cuda 
 
 # Spindle motion affects EB1 comet trajectory tracking
 Member: Chew Wei Xiang
