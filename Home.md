@@ -94,11 +94,11 @@ Member: Chew Wei Xiang
 EB1 comet data from Lattice Light Sheet imaging contains rich spatiotemporal information about microtubule dynamics in dividing cell. However, accurate tracking of the comets are hindered by several factors that include the motion of spindle. In previous analysis, the translation and rotation of spindle with respect to the cell have been corrected. Still, the tracking results contains zig-zag trajectory and contains widely distributed comet speed. In this work, i look into the other modes of spindle motion: spindle length fluctuation and the rotational movement of centrosomes along the spindle axis. The effect of the motions on apparent EB1 comet speed and comet trajectory are simulated. Simulated result will be subjected to movement correction in the future.  
 
 result:
--both spindle length fluctuation and axial rotation not only have widens the speed distribution but also  reduces the straightness of trajectories.  
+* both spindle length fluctuation and axial rotation not only have widens the speed distribution but also  reduces the straightness of trajectories.  
 
 future works:
--algorithm for movement correction before automated tracking
--investigate the effect of centrosomes coordinate estimation error
+* algorithm for movement correction before automated tracking
+* investigate the effect of centrosomes coordinate estimation error
 
 # Messenger concentration profile for Cytopede. 
 Member: Chin Yin Fai
