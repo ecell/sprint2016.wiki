@@ -137,7 +137,7 @@ https://github.com/ToruNiina/ecell4/tree/sprint
 
 結果:
 
-[!BDpolygon](bdstr_60.gif)
+![BDpolygon](bdstr_60.gif)
 
 # WeBBs
 
