@@ -83,6 +83,11 @@ Results:
 1. Can simulate diffusion of 10,000,000 molecules with 5 nm diameter at 1e-12 m^2/s for 10 s, which takes 11 hours of total run time
 1. Achieved 125x speedup compared to serial implementation on Intel Xeon X5680 3.33 GHz
 
+Future work:
+
+1. Extend to include reactions
+2. Multi-GPU implementation
+
 # Spindle motion affects EB1 comet trajectory tracking
 Member: Chew Wei Xiang
 
