@@ -49,8 +49,8 @@ E-Cell3を用いたシミュレーションプロジェクト。遺伝子回路(
 
 Member: Yasuhiro Naito, Yuki Sasahara(B2)
 
-pythonスクリプトのみでモデルを記述できるようにする。
-VariableをValueでのみ設定可能なため、MolarConcでも設定できるようにする。
+モデルファイルを読み込むとできることを、pythonスクリプトのみで実行できるようにしたい。
+VariableをMolarConcで設定できないため、これをできるように、E-Cell3のversion upを行う。
 
 # SPADE
 
