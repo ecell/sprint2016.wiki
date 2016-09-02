@@ -77,10 +77,11 @@ Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Code is available at https://github.com/satya-arjunan/spatiocyte-cuda 
 
 Results:
+
 1. Successfully implemented diffusion with GPU using CUDA Thrust on nVidia GTX 980
-2. Avoided race conditions using atomic operation CAS (compare and swap)
-3. Can simulate diffusion of 10,000,000 molecules with 5 nm diameter at 1e-12 m^2/s for 10 s, which takes 11 hours of total run time
-4. Achieved 125x times speedup compared to serial implementation of Intel Xeon X5680 3.33 GHz
+1. Avoided race conditions using atomic operation CAS (compare and swap)
+1. Can simulate diffusion of 10,000,000 molecules with 5 nm diameter at 1e-12 m^2/s for 10 s, which takes 11 hours of total run time
+1. Achieved 125x times speedup compared to serial implementation of Intel Xeon X5680 3.33 GHz
 
 # Spindle motion affects EB1 comet trajectory tracking
 Member: Chew Wei Xiang
