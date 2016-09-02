@@ -34,9 +34,11 @@
   - GARUDAは現状リモートの計算環境を利用するような用途を想定していない
 - 代替策として EGFRDSimulator を GillespieSimulator に置換して実行した
   - 結果 ![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
+- AlgoBuilder gadget がまだExcelフォーマットをサポートしておらずExcel gadget連携は見送った
 
 ## コード成果物と今後
 - https://github.com/ecell/ecell4-garuda
+- Excel gadgetとの連携
 - 初心者の期待と EGFRDSimulator の計算時間にどう折り合いをつけるか
 - GARUDA公式 gadget としての配布
 
