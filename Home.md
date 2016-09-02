@@ -100,7 +100,7 @@ ecell/BDsimulationに粒子を反射する壁としてのポリゴンを導入�
 
 https://github.com/ToruNiina/ecell4
 
-# Webbs
+# WeBBs
 
 Member: Yasuhide Onuma
 
