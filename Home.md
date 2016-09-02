@@ -126,9 +126,14 @@ Member: Toru Niina
 
 ecell/BDsimulationに粒子を反射する壁としてのポリゴンを導入する。
 
+意義
+
+- eGFRDに任意の形状のポリゴンを入れて、核その他の膜構造体による空間の分割を表現できるようにする布石的なもの
+- さらに遠い目標として、鋭意制作中のgfrd-polygonが完成すれば膜タンパクとの反応も視野に入る
+
 コード:
 
-https://github.com/ToruNiina/ecell4
+https://github.com/ToruNiina/ecell4 の sprint branch
 
 # WeBBs
 
