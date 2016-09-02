@@ -93,6 +93,11 @@ Member: Chew Wei Xiang
 
 EB1 comet data from Lattice Light Sheet imaging contains rich spatiotemporal information about microtubule dynamics in dividing cell. However, accurate tracking of the comets are hindered by several factors that include the motion of spindle. In previous analysis, the translation and rotation of spindle with respect to the cell have been corrected. Still, the tracking results contains zig-zag trajectory and contains widely distributed comet speed. In this work, i look into the other modes of spindle motion: spindle length fluctuation and the rotational movement of centrosomes along the spindle axis. The effect of the motions on apparent EB1 comet speed and comet trajectory are simulated. Simulated result will be subjected to movement correction in the future.    
 
+# Messenger concentration profile for Cytopede. 
+Member: Chin Yin Fai
+
+Cytopede is a simulation tool which allow cell motility (mechanics) to be simulated in 3 dimension using mesh based technique. The have successfully modeled the migration movement of fibroblast cell. We have created a messenger concentration profile for Cytopede. Messenger is the “signal” created in Cytopede method to define the protrusion area in the cell and it is always fixed at the right edge of the cell to have a fixed movement. The concentration profile created here can be used in the future for validation where we can create the same profile for Spatiocyte. Currently, we are able to recreate the exact movement of the fibroblast cell in Spatiocyte, but we have yet to reproduce the species concentration and reaction. 
+
 # E-Cell4 DataSource  
 
 Member: Keita Sasaki
