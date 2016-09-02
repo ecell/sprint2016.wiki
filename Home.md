@@ -10,7 +10,7 @@ Member: Kozo Nishida
 E-Cell4で1分子粒度のシミュレーションを行うGARUDA gadgetを作る．
 
 ## 目的
-- GARUDAでE-Cell4の売りである1分子粒度のシミュレーションを容易に試してもらうことを可能にする
+- GARUDAでE-Cell4の売りである[1分子粒度のシミュレーション](http://www.riken.jp/pr/press/2010/20100129/)を容易に試してもらうことを可能にする
 - E-Cellは1つのモデルに対して複数のアルゴリズム，空間表現のシミュレータを容易にスイッチできることが最大の特徴だがgadgetでは1分子に絞る(他gadgetとの差別化狙う)
   - 前年度はODEシミュレーションを行うgadgetを試作，その後E-Cell, GARUDA(AlgoBuilder)共に改善があり，gadget提供の方針を変更
 
