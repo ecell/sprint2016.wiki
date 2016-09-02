@@ -35,20 +35,15 @@
 - 代替策として EGFRDSimulator を GillespieSimulator に置換して実行した
   - 結果 ![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
 
-## about Algo builder gadget
+
+## メモ
+### about Algo builder gadget
 - https://github.com/kozo2/keggclient-gadget は大部分のガジェットで共通するソケット通信部分なども自分で書いておりガジェット作成者の重荷となっていた
-- SBI Nikos Tsorman さんによる Algo builder では上記のようなソケット通信部分を書くことを不要にしPythonやRなどの
+- SBI Nikos Tsorman さんによる AlgoBuilder を用いると上記のようなソケット通信部分を書くことは不要となり，PythonやRなどのスクリプトとIn-Outのデータフォーマットさえ決まればGARUDA gadgetが作成できる
 
-## Input format
-
-
-## Output format
-
-## about Excel gadget
+### Excel gadget
 - http://50.112.254.186/node/70
 - Windowsのみのサポート
 
-## E-Cell4 single particle simulation gadget
-
-## Links
+### Links
 - [GARUDA GATEWAY beta](50.112.254.186) accountを作成する，など．
