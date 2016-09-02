@@ -29,9 +29,11 @@
 
 ## 結果
 - EGFRDSimulator は 上記の単純な可逆反応1本，0.01秒刻み0.1秒までのシミュレーションでもWindows10ラップトップ corei7 5500U では計算が終わらなかった
-- 現状のGARUDAの提供形態ではWindowsローカルのE-Cell4しかシミュレーション
-
-![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
+- 現状のGARUDAの提供形態ではWindowsローカルのE-Cell4しかシミュレーションを走らせる選択肢がない
+  - Excel ガジェットがWindowsしかサポートされていない
+  - GARUDAは現状リモートの計算環境を利用するような用途を想定していない
+- 代替策として EGFRDSimulator を GillespieSimulator に置換して実行した
+  - 結果 ![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
 
 ## about Algo builder gadget
 - https://github.com/kozo2/keggclient-gadget は大部分のガジェットで共通するソケット通信部分なども自分で書いておりガジェット作成者の重荷となっていた
