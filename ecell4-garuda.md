@@ -35,8 +35,10 @@
 - 代替策として EGFRDSimulator を GillespieSimulator に置換して実行した
   - 結果 ![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
 
-## ソースコード
+## コード成果物と今後
 - https://github.com/ecell/ecell4-garuda
+- 初心者の期待と EGFRDSimulator の計算時間にどう折り合いをつけるか
+- GARUDA公式 gadget としての配布
 
 ## メモ
 ### about Algo builder gadget
