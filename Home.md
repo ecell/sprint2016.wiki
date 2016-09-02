@@ -5,7 +5,7 @@ Please write a brief explanation with a link to your project page.
 
 # [E-Cell4, Garuda](https://github.com/ecell/sprint2016/wiki/ecell4-garuda)
 
-Member: Kozo Nishida
+Member: Kozo Nishida, Nikos Tsorman
 
 E-Cell4で1分子粒度のシミュレーションを行うGARUDA gadgetを作る．
 
