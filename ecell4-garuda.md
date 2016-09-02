@@ -25,7 +25,7 @@
     0.1 | 2 | 2 | 58 | ...
     ... | ... | ... | ...
 
-    
+    [結果例](https://github.com/ecell/sprint2016/blob/master/timeseries.csv)
 
 ## 結果
 - EGFRDSimulator は 上記の単純な可逆反応1本，0.01秒刻み0.1秒までのシミュレーションでもWindows10ラップトップ corei7 5500U では計算が終わらなかった
