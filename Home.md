@@ -119,7 +119,7 @@ https://github.com/ToruNiina/ecell4
 
 Member: Yasuhide Onuma
 
-Webブラウザ上で行える細胞シミュレーション環境WeBBsの開発を行う。今回はユーザーが行ったシミュレーションデータをCSVファイル形式でダウンロードできるようにする。
+Webブラウザ上で行える細胞シミュレーション環境WeBBsの開発を行う。今回はユーザーが行ったシミュレーションデータをCSVファイル形式でダウンロードできるようにする。さらにProperty欄に詳細が表示されるようにした。
 
 
 # CCA with Group Sparsity
