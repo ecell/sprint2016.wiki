@@ -133,7 +133,7 @@ ecell/BDsimulationに粒子を反射する壁としてのポリゴンを導入�
 
 コード:
 
-https://github.com/ToruNiina/ecell4 の sprint branch
+https://github.com/ToruNiina/ecell4/tree/sprint
 
 # WeBBs
 
