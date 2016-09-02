@@ -36,8 +36,9 @@
   - 結果 ![](https://github.com/ecell/sprint2016/blob/master/ecell-garuda-timeseries.png?raw=true)
 - AlgoBuilder gadget がまだExcelフォーマットをサポートしておらずExcel gadget連携は見送った
 
-## コード成果物と今後
+## 成果など
 - https://github.com/ecell/ecell4-garuda
+  - Nikos さんとの直接の会話により，最新のgadget作成法情報を取得 (AlgoBuilderを利用したgadgetの構築)
 - Excel gadgetとの連携
 - 初心者の期待と EGFRDSimulator の計算時間にどう折り合いをつけるか
 - GARUDA公式 gadget としての配布
