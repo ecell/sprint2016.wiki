@@ -1,5 +1,7 @@
 ## 方法
-- 「反応前分子，反応後分子，分子径(全分子一律)，拡散係数(全分子一律)，
+
+- SBI Nikos Tsorman さん作AlgoBuilder gadget で E-Cell4用PythonスクリプトをラップしGARUDA gadgetとして提供する
+- 各反応を1行としたテーブルテキストをGARUDAのinputとする各列は「反応前分子，反応後分子，分子径(全分子一律)，拡散係数(全分子一律)，反応速度係数
 - 売りであるJupyter統合もここでは捨てる，インストールもgadgetの中で行う(E-Cellアイコンのクリックだけで内部で行う)，とりあえずExcelのスプレッドシートがあればGARUDAからE-Cellを試すことができるようにする
 - InputもoutputもExcel
 
