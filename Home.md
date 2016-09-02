@@ -46,6 +46,7 @@ Member: Asami Narita(B2), Ayaka Matsuo(B3), Shoko Jinno(B4), Maiko Wakita(B4)
 E-Cell3を用いたシミュレーションプロジェクト。遺伝子回路(B2:Narita), 赤血球(B3:Matsuo), 肝臓(B4:Jinno),
 神経(B4:Wakita)のシミュレーションに関してモデル化やスクリプトの作成を行う。
 
+
 Member: Yasuhiro Naito, Yuki Sasahara(B2)
 
 pythonスクリプトのみでモデルを記述できるようにする。
