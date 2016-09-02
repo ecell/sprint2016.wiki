@@ -67,10 +67,8 @@ Member : Masaki Watabe
 
 # WBA
 
-# Spatiocyte on a GPU
+# Spatiocyte on a Graphics Processing Unit
 Member: Satya Arjunan
-
-Skills required: C++
 
 Implementing the Spatiocyte method on a Graphics Processing Unit (GPU).
 * Diffusion is the most costly operation
