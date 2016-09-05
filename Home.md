@@ -37,7 +37,7 @@ Member: Suguru Kato
 Repository: https://github.com/0ncorhynchus/unity_ecell
 
 UnityでE-Cell4のsimulation結果を可視化する。
-反応とかの情報を表示するところまでできるかは未定。
+反応等の情報を表示するところまで行えるかは未定。
 
 # E-Cell3
 Member: Asami Narita(B2), Ayaka Matsuo(B3), Shoko Jinno(B4), Maiko Wakita(B4)
@@ -115,7 +115,7 @@ Cytopede is a simulation tool which allow cell motility (mechanics) to be simula
 Member: Keita Sasaki
 
 データベースからデータを抽出し、シミュレーションで使いやすい形に整形する。　　
-時間があれば、E-Cell4のReactionを生成できるようにする。
+E-Cell4のReactionを生成できるようにする。
 
 # Structure support for E-Cell4 BD simulation
 
